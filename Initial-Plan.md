@@ -17,7 +17,8 @@ MVP
 
 v2
 
-1. Spice up the UI - make interactive and aesthetic.
-2. Add phone-keyboard UI with functional tests. - https://codesandbox.io/s/4wttn?file=/src/T9.js https://hodgef.com/simple-keyboard/documentation/options/theme/ 
-3. Add suitable real word list, with definitions.
-4. Add e2e tests with cypress.
+    1. Spice up the UI - make interactive and aesthetic.
+    2. Add phone-keyboard UI with functional tests. - https://codesandbox.io/s/4wttn?file=/src/T9.js https://hodgef.com/simple- 
+       keyboard/documentation/options/theme/ 
+    3. Add suitable real word list, with definitions.
+    4. Add e2e tests with cypress.
