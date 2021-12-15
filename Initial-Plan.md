@@ -1,9 +1,9 @@
 MVP
 
     1. Set up project
-        a. good README.
-        b. planning notes.
-        c. docs/wiki.
+        a. Good README.
+        b. Planning notes.
+        c. Docs/Wiki.
         d. Branches and PRs.
     2. Create a basic input with React, that posts to Express API endpoint with feature tests.
     3. Create a word table for TDD i.e.
@@ -21,4 +21,5 @@ v2
     2. Add phone-keyboard UI with functional tests. - https://codesandbox.io/s/4wttn?file=/src/T9.js https://hodgef.com/simple- 
        keyboard/documentation/options/theme/ 
     3. Add suitable real word list, with definitions.
-    4. Add e2e tests with cypress.
+    4. (Nice To Have) Add e2e tests with cypress.
+    5. (Nice To Have) Migrate project to TypeScript.
